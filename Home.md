@@ -1,0 +1,1 @@
+Welcome to the wiki of the game project called "**Rumble In The Factory**"! Here you can find information about the project in a much wider range.
