@@ -9,9 +9,11 @@ The main menu scene is a scene launched at the start of the application. It cons
 The player can select one of three available options:
 * 1 PLAYER,
 * 2 PLAYERS,
-* EXIT.
+* EXIT\*.
 
-The first two options initialise the [stage selection scene](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/wiki/Stage-Selection). The last one quits the application.
+The first two options initialise the [[stage selection scene|Stage-Selection]]. The last one quits the application.
+
+> \* - there was the "**Construction**" option in the original game, however it was replaced with the "**Exit**" (click [[here|differences-to-the-original-game]] to display more information)
 ### 1 Player
 One player mode sends a trigger signal to the game to hide some objects being active only for the second player. It allows you to start the game only for one player.
 ### 2 Players
