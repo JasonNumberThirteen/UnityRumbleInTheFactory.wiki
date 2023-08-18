@@ -1,0 +1,12 @@
+"**Rumble In The Factory**" is a game project inspired by "**Battle City**" made in 1985 by [Namco](https://en.wikipedia.org/wiki/Namco "Namco - Wikipedia"). Although I did my best to keep the biggest part of the original game unchanged, there **ARE** some significant differences (some of them improve flexibility) which may not be noticeable at first sight. All differences are written below:
+- Overall
+	- **The whole graphics were made by myself**
+- Main Menu
+	- The **Construction** option was replaced with the **Exit** (instead of the builtin level editor, there is a system which read data files in [JSON](https://en.wikipedia.org/wiki/JSON "JSON - Wikipedia") format)
+	- The moving parts of the background for the stage number counter **move horizontally**, not vertically
+- Stage Selection
+	- **There is no constant amount of stages** (35) - here it depends on data files found by the "StageLoader" component; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
+- Stage
+	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
+- Score
+	- **The constant number of enemy types** (4) **was removed**, here is dependant of defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
