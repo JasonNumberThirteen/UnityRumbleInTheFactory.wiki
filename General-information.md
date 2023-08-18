@@ -1,0 +1,3 @@
+The "**General information**" page shows all basic information about the project.
+* Click the "[Game rules](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/wiki/Game-rules)" page to read about the game rules such as conditions when the game is won
+* Click the "[Differences to the original game](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/wiki/Differences-to-the-original-game)" to display details about the differences existing in the project compared to the game inspired by.
