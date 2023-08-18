@@ -7,4 +7,8 @@
 3. [[SCENES|scenes]]
 	* [[Main Menu|main-menu]]
 	* [[Stage Selection|stage-selection]]
+	* [[Stage|stage]]
+	* [[Score|score]]
+	* [[Game Over|game-over]]
+	* [[High Score|high-score]]
 4. [[PROJECT STATUS|project-status]]
