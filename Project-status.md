@@ -2,10 +2,12 @@ The all remaining tasks to complete are written below (tasks are split by the sc
 
 1. **MAIN MENU** (DONE)
 2. **STAGE SELECTION**
+	- [ ] Refactoring of code
+		- [ ] StageSelectionInput
 	- [X] Return to the main menu
 	- [X] Automatic load of JSON files in directory
 	- [X] Inclusion of case when there are no stages to select
-	- [ ] Check of input modifying the stage number if no stages found
+	- [X] Check of input modifying the stage number if no stages found
 	- [X] Fast scroll of the stage numer when one of keys is being held
 3. **STAGE**
 	- [ ] Music
@@ -28,7 +30,7 @@ The all remaining tasks to complete are written below (tasks are split by the sc
 		- [X] Balance of the player robots statistics on every rank
 		- [X] Growth of difficulty everytime when beaten the last stage
 		- [X] Color lerp of the bonus enemy robot dependant of time scale
-		- [ ] Ignoring defeated enemies by players when the game is already lost (case when the player defeats an enemy before the "Game Over" text starts moving)
+		- [X] Ignoring defeated enemies by players when the game is already lost (case when the player defeats an enemy before the "Game Over" text starts moving)
 		- [ ] Exclusion of tiles from stage data in occupied places (the nuke with bricks tiles surrounding it & spawners)
 	- [X] Optimisations
 		- [X] BonusRenderer (replacement of the Update method with the InvokeRepeating to avoid calls per frame)
@@ -65,6 +67,7 @@ The all remaining tasks to complete are written below (tasks are split by the sc
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
 	- [ ] Refactoring of code
+		- [ ] ScoreUIManager
 	- [ ] Points count for the player 2
 	- [ ] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
