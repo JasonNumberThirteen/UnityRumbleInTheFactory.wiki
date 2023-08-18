@@ -1,4 +1,4 @@
-The all remaining tasks to complete are written below (tasks are split by the scenes):
+The all remaining tasks to complete are written below (tasks are split by the [[scenes|scenes]]):
 
 1. **MAIN MENU** (DONE)
 2. **STAGE SELECTION**
