@@ -1,4 +1,4 @@
-Bonuses are collectible objects aiding the players in the battle against hostile robots. There are six types of them and each gives different effects. They are spawned when the player damages (or defeats) a special "glowing" enemy robot. The player receives 500 points for collecting a bonus, however they must be quick because it disappears after a short time. The bonuses and their effects are detailed in the following table:
+Bonuses are collectible objects aiding the players in the battle against hostile [[robots|robots]]. There are six types of them and each gives different effects. They are spawned when the player damages (or defeats) a special "glowing" enemy robot. The player receives 500 points for collecting a bonus, however they must be quick because it disappears after a short time. The bonuses and their effects are detailed in the following table:
 
 | Sprite | Name | Effect |
 | :---: | --- | --- |
