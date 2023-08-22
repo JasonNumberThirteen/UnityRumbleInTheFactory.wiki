@@ -1,3 +1,3 @@
-<img align="right" src="https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/assets/40078536/ea2e1620-4bff-475e-8453-8f6c02ff8347"/>
+<img align="right" src="https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/assets/40078536/359f45ac-5a9c-4200-9466-306b3b3bf29d"/>
 
 Spawners are responsible for creating [[robot|robots]] entities and placing them on the stage board during the [[gameplay|stage]]. When they start blinking, they spawn a robot after a short time. Spawners cannot be damaged or destroyed, furthermore, any entity can walk through them. There are 3 of them on the top of the stage board (enemy spawners) and another ones on the bottom next to the [[nuke|nuke]] (player spawners). Depending on the [[selected game mode|main-menu]], it can be only one to the left or both on opposite sides of the [[nuke|nuke]].
