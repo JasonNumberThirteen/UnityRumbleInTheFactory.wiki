@@ -1,0 +1,3 @@
+<img align="right" src="https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/assets/40078536/d76c9a98-8a0b-49d3-a8e1-3e960f904e8b"/>
+
+The nuke is a key object which must be protected by the players at all costs. It is always placed on the bottom of the stage board (the [[stage scene|stage]]) and is surrounded by [[brick tiles|tiles]]. Firing towards it causes an explosion and the player loses the game (see "[[Game rules|game-rules]]" for more information). The nuke can be destroyed by any [[robot|robots]], no matter if it is the player or an enemy. When that happens, the game is immediately interrupted.
