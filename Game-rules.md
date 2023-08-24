@@ -5,9 +5,9 @@ Entire gameplay is in the [[stage scene|stage]].
 ## Win condition
 The player won the game if **all** the following conditions are met:
 1. All enemies are defeated,
-2. The [[nuke||nuke]] is not destroyed,
+2. The [[nuke|nuke]] is not destroyed,
 3. At least one player is still alive.
 ## Lose condition
 The player loses the game if **any** of the following conditions is met:
-1. The [[nuke||nuke]] is destroyed,
+1. The [[nuke|nuke]] is destroyed,
 2. All active players lost all lives.
