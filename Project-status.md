@@ -15,10 +15,10 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Player 2
 		- [ ] Input
-		- [ ] Spawn
+		- [X] Spawn
 		- [X] Points gain
-		- [ ] Sprite sheet
-		- [ ] Bullet prefab
+		- [X] Sprite sheet
+		- [X] Bullet prefab
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
@@ -62,7 +62,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] EnemySpawnManager (reduction of code complexity)
 		- [X] EnemyRobotMovement
 	- [ ] New implementations
-		- [ ] Graphical representation of current difficulty tier when the stage begins
+		- [X] Graphical representation of current difficulty tier when the stage begins
 		- [ ] Player robot telefragging when it is placed on one of enemy spawners which spawned an enemy
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
