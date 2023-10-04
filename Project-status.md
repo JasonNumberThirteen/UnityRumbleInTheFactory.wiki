@@ -1,20 +1,13 @@
 The all remaining tasks to complete are written below (tasks are split by the [[scenes|scenes]]):
 
 1. **MAIN MENU** (DONE)
-2. **STAGE SELECTION**
-	- [ ] Refactoring of code
-		- [ ] StageSelectionInput
-	- [X] Return to the main menu
-	- [X] Automatic load of JSON files in directory
-	- [X] Inclusion of case when there are no stages to select
-	- [X] Check of input modifying the stage number if no stages found
-	- [X] Fast scroll of the stage numer when one of keys is being held
+2. **STAGE SELECTION** (DONE)
 3. **STAGE**
 	- [ ] Music
 	- [ ] Player 1
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Player 2
-		- [ ] Input
+		- [X] Input
 		- [X] Spawn
 		- [X] Points gain
 		- [X] Sprite sheet
