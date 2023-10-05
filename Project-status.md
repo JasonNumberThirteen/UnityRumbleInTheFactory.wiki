@@ -44,7 +44,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] Player robot bullet object destruction
 	- [X] Flexible input
 	- [ ] Gameplay tests
-	- [ ] New enemy types
+	- [X] New enemy types
 	- [ ] Refactoring of code
 		- [X] BonusTrigger
 		- [ ] StageManager (reduction of code complexity, decomposition of the class)
