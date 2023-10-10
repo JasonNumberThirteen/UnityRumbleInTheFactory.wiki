@@ -3,7 +3,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 1. **MAIN MENU** (DONE)
 2. **STAGE SELECTION** (DONE)
 3. **STAGE**
-	- [ ] Music
+	- [X] Music
 	- [ ] Player 1
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Player 2
@@ -64,8 +64,5 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [ ] Points count for the player 2
 	- [ ] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
-5. **GAME OVER**
-	- [ ] Music
-6. **HIGH SCORE**
-	- [ ] Music
-	- [X] Refactoring of code
+5. **GAME OVER** (DONE)
+6. **HIGH SCORE** (DONE)
