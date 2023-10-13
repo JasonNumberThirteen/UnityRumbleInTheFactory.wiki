@@ -23,8 +23,10 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [X] Balance of the player robots statistics on every rank
 		- [X] Growth of difficulty everytime when beaten the last stage
 		- [X] Color lerp of the bonus enemy robot dependant of time scale
-		- [X] Ignoring defeated enemies by players when the game is already lost (case when the player defeats an enemy before the "Game Over" text starts moving)
+		- [ ] Enemy robot "bonus" properties added by script instead of a bunch of prefabs
+		- [ ] Merge of enemy robot data scriptable objects ("normal" and bonus enemies separately)
 		- [ ] Exclusion of tiles from stage data in occupied places (the nuke with bricks tiles surrounding it & spawners)
+		- [X] Ignoring defeated enemies by players when the game is already lost (case when the player defeats an enemy before the "Game Over" text starts moving)
 	- [X] Optimisations
 		- [X] BonusRenderer (replacement of the Update method with the InvokeRepeating to avoid calls per frame)
 		- [X] PlayerRobotMovement (update of collision detector rotation only once when it is necessary)
