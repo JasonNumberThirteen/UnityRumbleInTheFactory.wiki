@@ -50,16 +50,16 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [X] New enemy types
 	- [ ] Refactoring of code
 		- [X] BonusTrigger
-		- [ ] StageManager (reduction of code complexity, decomposition of the class)
-		- [ ] StageUIManager (reduction of code complexity, resetting both players' lists of defeated enemies when the stage starts, methods for updating counters separately)
+		- [ ] StageManager (reduction of code complexity, decomposition of the class, resetting both players' lists of defeated enemies when the stage starts)
+		- [X] StageUIManager
 		- [X] PlayerRobotRank
 		- [ ] EnemyRobotFreeze (editing movement directly outside of the EnemyRobotMovement script)
 		- [X] EnemyRobotHealth
 		- [ ] EnemySpawnManager (reduction of code complexity)
 		- [X] EnemyRobotMovement
-	- [ ] New implementations
+	- [X] New implementations
 		- [X] Graphical representation of current difficulty tier when the stage begins
-		- [ ] Player robot telefragging when it is placed on one of enemy spawners which spawned an enemy
+		- [X] Player robot telefragging when is placed on one of enemy spawners which spawned an enemy
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
 	- [ ] Refactoring of code
@@ -67,6 +67,6 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [ ] Points count for the player 2
 	- [ ] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
-	- [ ] Count of another enemy types when there are many of them
+	- [X] Count of another enemy types when there are many of them
 5. **GAME OVER** (DONE)
 6. **HIGH SCORE** (DONE)
