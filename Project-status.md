@@ -16,7 +16,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
 		- [ ] Getting stuck by enemies after changing direction (occurs randomly)
-		- [ ] Respawn of the player one robot when the player two robot is defeated
+		- [X] Respawn of the player one robot when the player two robot is defeated
 		- [ ] Clash of enemies when one of them is placed on a spawner and it spawned the other one
 		- [ ] No bullet movement when the player change movement direction and steps on slippery floor tiles
 		- [ ] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
