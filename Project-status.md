@@ -54,7 +54,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [ ] Refactoring of code
 		- [ ] ScoreUIManager
 	- [ ] Points count for the player 2
-	- [ ] Sound effect of counted points
+	- [X] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
 	- [X] Count of another enemy types when there are many of them
 5. **GAME OVER** (DONE)
