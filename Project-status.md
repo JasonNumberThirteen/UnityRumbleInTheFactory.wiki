@@ -20,17 +20,8 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] Clash of enemies when one of them is placed on a spawner and it spawned the other one
 		- [ ] No bullet movement when the player change movement direction and steps on slippery floor tiles
 		- [ ] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
-	- [ ] Adjustments
-		- [X] Balance of the player robots statistics on every rank
-		- [X] Growth of difficulty everytime when beaten the last stage
-		- [X] Color lerp of the bonus enemy robot dependant of time scale
-		- [ ] Enemy robot "bonus" properties added by script instead of a bunch of prefabs
-		- [X] Merge of enemy robot data scriptable objects ("normal" and bonus enemies separately)
-		- [X] Exclusion of tiles from stage data in occupied places (the nuke with bricks tiles surrounding it & spawners)
-		- [X] Ignoring defeated enemies by players when the game is already lost (case when the player defeats an enemy before the "Game Over" text starts moving)
+	- [X] Adjustments
 	- [X] Optimisations
-		- [X] BonusRenderer (replacement of the Update method with the InvokeRepeating to avoid calls per frame)
-		- [X] PlayerRobotMovement (update of collision detector rotation only once when it is necessary)
 	- [ ] Sound effects
 		- [ ] Game pause
 		- [ ] Bonus spawn
@@ -58,8 +49,6 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] EnemySpawnManager (reduction of code complexity)
 		- [X] EnemyRobotMovement
 	- [X] New implementations
-		- [X] Graphical representation of current difficulty tier when the stage begins
-		- [X] Player robot telefragging when is placed on one of enemy spawners which spawned an enemy
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
 	- [ ] Refactoring of code
