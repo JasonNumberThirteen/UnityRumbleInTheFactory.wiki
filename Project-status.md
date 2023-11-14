@@ -42,7 +42,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [X] New enemy types
 	- [ ] Refactoring of code
 		- [X] BonusTrigger
-		- [ ] StageManager (reduction of code complexity, decomposition of the class, resetting both players' lists of defeated enemies when the stage starts)
+		- [ ] StageManager (reduction of code complexity)
 		- [X] StageUIManager
 		- [X] PlayerRobotRank
 		- [ ] EnemyRobotFreeze (editing movement directly outside of the EnemyRobotMovement script)
