@@ -25,17 +25,18 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [ ] Sound effects
 		- [ ] Game pause
 		- [ ] Bonus spawn
-		- [ ] Robot damage
+		- [X] Robot damage
 		- [ ] Bonus collect
 		- [ ] New high score
-		- [ ] Nuke destruction
+		- [ ] Nuke explosion
 		- [ ] Player robot idle
 		- [ ] Player robot shoot
 		- [ ] Player robot movement
-		- [ ] Enemy robot destruction
-		- [ ] Player robot destruction
+		- [ ] Enemy robot explosion
+		- [ ] Player robot explosion
 		- [ ] Player robot life receive
-		- [ ] Player robot bullet object destruction
+		- [ ] Player robot bullet object explosion
+		- [ ] Player robot enter on slippery floor
 	- [X] Flexible input
 	- [ ] Gameplay tests
 	- [X] New enemy types
