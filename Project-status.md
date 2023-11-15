@@ -47,7 +47,7 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [X] PlayerRobotRank
 		- [ ] EnemyRobotFreeze (editing movement directly outside of the EnemyRobotMovement script)
 		- [X] EnemyRobotHealth
-		- [ ] EnemySpawnManager (reduction of code complexity)
+		- [X] EnemySpawnManager
 		- [X] EnemyRobotMovement
 	- [X] New implementations
 	- [X] Compatibility for every aspect ratio
