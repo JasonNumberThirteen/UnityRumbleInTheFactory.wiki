@@ -26,13 +26,13 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] Game pause
 		- [ ] Bonus spawn
 		- [X] Robot damage
-		- [ ] Bonus collect
+		- [X] Bonus collect
 		- [ ] New high score
 		- [ ] Nuke explosion
 		- [ ] Player robot idle
 		- [ ] Player robot shoot
 		- [ ] Player robot movement
-		- [ ] Enemy robot explosion
+		- [X] Enemy robot explosion
 		- [ ] Player robot explosion
 		- [ ] Player robot life receive
 		- [ ] Player robot bullet object explosion
