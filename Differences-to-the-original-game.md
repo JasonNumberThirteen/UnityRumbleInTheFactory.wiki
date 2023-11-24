@@ -1,6 +1,6 @@
 "**Rumble In The Factory**" is a game project inspired by "**Battle City**" made in 1985 by [Namco](https://en.wikipedia.org/wiki/Namco "Namco - Wikipedia"). Although I did my best to keep the biggest part of the original game unchanged, there **ARE** some significant differences (some of them improve flexibility) which may not be noticeable at first sight. All differences are written below:
 - Overall
-	- **The whole graphics were made by myself**
+	- **The whole graphics, music and sound effects were made by myself**
 - [[Main Menu|main-menu]]
 	- The **Construction** option was replaced with the **Exit** (instead of the builtin level editor, there is a system which read data files in [JSON](https://en.wikipedia.org/wiki/JSON "JSON - Wikipedia") format)
 	- The moving parts of the background for the stage number counter **move horizontally**, not vertically
