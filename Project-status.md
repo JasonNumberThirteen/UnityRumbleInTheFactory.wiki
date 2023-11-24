@@ -53,8 +53,6 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
 	- [X] Refactoring of code
-		- [X] ScoreUIManager
-		- [X] ScorePointsRowsBuilder
 	- [ ] Points count for the player 2
 	- [X] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
