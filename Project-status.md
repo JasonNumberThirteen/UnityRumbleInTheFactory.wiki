@@ -1,4 +1,4 @@
-The all remaining tasks to complete are written below (tasks are split by the [[scenes|scenes]]):
+All the remaining tasks to complete are written below (they are split by the [[scenes|scenes]]):
 
 1. **MAIN MENU** (DONE)
 2. **STAGE SELECTION** (DONE)
@@ -27,10 +27,9 @@ The all remaining tasks to complete are written below (tasks are split by the [[
 		- [ ] Bonus spawn
 		- [X] Robot damage
 		- [X] Bonus collect
-		- [ ] New high score
 		- [ ] Nuke explosion
 		- [ ] Player robot idle
-		- [ ] Player robot shoot
+		- [X] Player robot shoot
 		- [ ] Player robot movement
 		- [X] Enemy robot explosion
 		- [ ] Player robot explosion
