@@ -17,6 +17,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [X] Bonus placement in inaccessible areas
 		- [ ] Getting stuck by enemies after changing direction (occurs randomly)
 		- [X] Respawn of the player one robot when the player two robot is defeated
+		- [ ] Sound play of enemy robots explosion when collected the destruction bonus
 		- [ ] Clash of enemies when one of them is placed on a spawner and it spawned the other one
 		- [ ] No bullet movement when the player change movement direction and steps on slippery floor tiles
 		- [ ] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
@@ -24,7 +25,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 	- [X] Optimisations
 	- [ ] Sound effects
 		- [ ] Game pause
-		- [ ] Bonus spawn
+		- [X] Bonus spawn
 		- [X] Robot damage
 		- [X] Bonus collect
 		- [ ] Nuke explosion
@@ -33,8 +34,9 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [ ] Player robot movement
 		- [X] Enemy robot explosion
 		- [ ] Player robot explosion
+		- [X] Player robot bullet hit
 		- [ ] Player robot life receive
-		- [ ] Player robot bullet object explosion
+		- [ ] Player robot bullet bricks hit
 		- [ ] Player robot enter on slippery floor
 	- [X] Flexible input
 	- [ ] Gameplay tests
