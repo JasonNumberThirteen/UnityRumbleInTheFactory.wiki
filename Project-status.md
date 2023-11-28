@@ -15,13 +15,19 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
+		- [ ] Lock of player robot movement when the game is paused
 		- [ ] Getting stuck by enemies after changing direction (occurs randomly)
 		- [X] Respawn of the player one robot when the player two robot is defeated
-		- [ ] Sound play of enemy robots explosion when collected the destruction bonus
+		- [ ] Lock of the player robot movement when it touches a slippery floor tile
+		- [X] Sound play of enemy robots explosion when collected the destruction bonus
+		- [ ] Doubled count of defeated enemy when two bullets destroys it in the same time
 		- [ ] Clash of enemies when one of them is placed on a spawner and it spawned the other one
 		- [ ] No bullet movement when the player change movement direction and steps on slippery floor tiles
 		- [ ] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
-	- [X] Adjustments
+	- [ ] Adjustments
+		- [ ] Sound play when the player bullet hit metal tile
+		- [ ] Disable of the player robot movement sound when won the stage
+		- [ ] Play of the correct player robot movement sound dependant of all the players
 	- [X] Optimisations
 	- [ ] Sound effects
 		- [ ] Game pause
@@ -29,14 +35,14 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [X] Robot damage
 		- [X] Bonus collect
 		- [ ] Nuke explosion
-		- [ ] Player robot idle
+		- [X] Player robot idle
 		- [X] Player robot shoot
-		- [ ] Player robot movement
+		- [X] Player robot movement
 		- [X] Enemy robot explosion
 		- [ ] Player robot explosion
 		- [X] Player robot bullet hit
 		- [ ] Player robot life receive
-		- [ ] Player robot bullet bricks hit
+		- [ ] Player robot bullet tile hit
 		- [ ] Player robot enter on slippery floor
 	- [X] Flexible input
 	- [ ] Gameplay tests
