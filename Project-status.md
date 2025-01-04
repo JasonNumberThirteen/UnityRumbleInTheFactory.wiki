@@ -15,7 +15,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [ ] Graphics of the player robot for every rank
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
-		- [ ] Lock of player robot movement when the game is paused
+		- [X] Lock of player robot movement when the game is paused
 		- [ ] Getting stuck by enemies after changing direction (occurs randomly)
 		- [X] Respawn of the player one robot when the player two robot is defeated
 		- [ ] Lock of the player robot movement when it touches a slippery floor tile
@@ -48,18 +48,9 @@ All the remaining tasks to complete are written below (they are split by the [[s
 	- [ ] Gameplay tests
 	- [X] New enemy types
 	- [ ] Refactoring of code
-		- [X] BonusTrigger
-		- [X] StageManager
-		- [X] StageUIManager
-		- [X] PlayerRobotRank
-		- [ ] EnemyRobotFreeze (editing movement directly outside of the EnemyRobotMovement script)
-		- [X] EnemyRobotHealth
-		- [X] EnemySpawnManager
-		- [X] EnemyRobotMovement
-	- [X] New implementations
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
-	- [X] Refactoring of code
+	- [ ] Refactoring of code
 	- [ ] Points count for the player 2
 	- [X] Sound effect of counted points
 	- [X] Compatibility for every aspect ratio
