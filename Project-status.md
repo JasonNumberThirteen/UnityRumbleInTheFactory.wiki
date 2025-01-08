@@ -26,7 +26,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [X] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
 	- [ ] Adjustments
 		- [ ] Sound play when the player bullet hit metal tile
-		- [ ] Disable of the player robot movement sound when won the stage
+		- [X] Disable of the player robot movement sound when won the stage
 		- [ ] Play of the correct player robot movement sound dependant of all the players
 	- [X] Optimisations
 	- [ ] Sound effects
