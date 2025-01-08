@@ -23,7 +23,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [ ] Doubled count of defeated enemy when two bullets destroys it in the same time
 		- [ ] Clash of enemies when one of them is placed on a spawner and it spawned the other one
 		- [ ] No bullet movement when the player changes movement direction and steps on slippery floor tiles
-		- [ ] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
+		- [X] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
 	- [ ] Adjustments
 		- [ ] Sound play when the player bullet hit metal tile
 		- [ ] Disable of the player robot movement sound when won the stage
