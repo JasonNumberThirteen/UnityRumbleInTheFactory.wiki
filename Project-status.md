@@ -4,15 +4,15 @@ All the remaining tasks to complete are written below (they are split by the [[s
 2. **STAGE SELECTION** (DONE)
 3. **STAGE**
 	- [X] Music
-	- [ ] Player 1
-		- [ ] Graphics of the player robot for every rank
-	- [ ] Player 2
+	- [X] Player 1
+		- [X] Graphics of the player robot for every rank
+	- [X] Player 2
 		- [X] Input
 		- [X] Spawn
 		- [X] Points gain
 		- [X] Sprite sheet
 		- [X] Bullet prefab
-		- [ ] Graphics of the player robot for every rank
+		- [X] Graphics of the player robot for every rank
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
 		- [X] Lock of player robot movement when the game is paused
@@ -25,7 +25,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [ ] No bullet movement when the player changes movement direction and steps on slippery floor tiles
 		- [X] Clash of timer events when the nuke is destroyed as soon as defeated the last enemy (the score scene is loaded before the "Game Over" text stops moving)
 	- [ ] Adjustments
-		- [ ] Sound play when the player bullet hit metal tile
+		- [X] Sound play when the player bullet hit metal tile
 		- [X] Disable of the player robot movement sound when won the stage
 		- [ ] Play of the correct player robot movement sound dependant of all the players
 	- [X] Optimisations
