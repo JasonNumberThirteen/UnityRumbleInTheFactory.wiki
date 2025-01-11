@@ -5,14 +5,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 3. **STAGE**
 	- [X] Music
 	- [X] Player 1
-		- [X] Graphics of the player robot for every rank
 	- [X] Player 2
-		- [X] Input
-		- [X] Spawn
-		- [X] Points gain
-		- [X] Sprite sheet
-		- [X] Bullet prefab
-		- [X] Graphics of the player robot for every rank
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
 		- [X] Lock of player robot movement when the game is paused
@@ -47,7 +40,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 	- [X] Flexible input
 	- [ ] Gameplay tests
 	- [X] New enemy types
-	- [ ] Refactoring of code
+	- [X] Refactoring of code
 	- [X] Compatibility for every aspect ratio
 4. **SCORE**
 	- [ ] Refactoring of code
