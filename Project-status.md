@@ -9,9 +9,9 @@ All the remaining tasks to complete are written below (they are split by the [[s
 	- [ ] Bug fixes
 		- [X] Bonus placement in inaccessible areas
 		- [X] Lock of player robot movement when the game is paused
-		- [ ] Getting stuck by enemies after changing direction (occurs randomly)
+		- [X] Getting stuck by enemies after changing direction (occurs randomly)
 		- [X] Respawn of the player one robot when the player two robot is defeated
-		- [ ] Lock of the player robot movement when it touches a slippery floor tile
+		- [X] Lock of the player robot movement when it touches a slippery floor tile
 		- [X] Sound play of enemy robots explosion when collected the destruction bonus
 		- [ ] Doubled count of defeated enemy when two bullets destroys it in the same time
 		- [X] Clash of enemies when one of them is placed on a spawner and it spawned the other one
