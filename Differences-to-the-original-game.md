@@ -8,5 +8,6 @@
 	- **There is no constant amount of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
 - [[Stage|stage]]
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
+	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time.
 - [[Score|score]]
 	- **The constant number of enemy types** (4) **was removed**, here is dependant of defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
