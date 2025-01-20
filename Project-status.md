@@ -22,23 +22,23 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [X] Disable of the player robot movement sound when won the stage
 		- [ ] Play of the correct player robot movement sound dependant of all the players
 	- [X] Optimisations
-	- [ ] Sound effects
-		- [ ] Game pause
+	- [X] Sound effects
+		- [X] Game pause
 		- [X] Bonus spawn
 		- [X] Robot damage
 		- [X] Bonus collect
-		- [ ] Nuke explosion
+		- [X] Nuke explosion
 		- [X] Player robot idle
 		- [X] Player robot shoot
 		- [X] Player robot movement
 		- [X] Enemy robot explosion
-		- [ ] Player robot explosion
+		- [X] Player robot explosion
 		- [X] Player robot bullet hit
-		- [ ] Player robot life receive
-		- [ ] Player robot bullet tile hit
-		- [ ] Player robot enter on slippery floor
+		- [X] Player robot life receive
+		- [X] Player robot bullet tile hit
+		- [X] Player robot enter on slippery floor
 	- [X] Flexible input
-	- [ ] Gameplay tests
+	- [X] Gameplay tests
 	- [X] New enemy types
 	- [X] Refactoring of code
 	- [X] Compatibility for every aspect ratio
