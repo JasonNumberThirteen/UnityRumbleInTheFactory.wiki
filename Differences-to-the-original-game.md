@@ -5,7 +5,7 @@
 	- The **Construction** option was replaced with the **Exit** (instead of the builtin level editor, there is a system which read data files in [JSON](https://en.wikipedia.org/wiki/JSON "JSON - Wikipedia") format)
 	- The moving parts of the background for the stage number counter **move horizontally**, not vertically
 - [[Stage Selection|stage-selection]]
-	- **There is no constant amount of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
+	- **There is no constant number of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
 - [[Stage|stage]]
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
 	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time.
