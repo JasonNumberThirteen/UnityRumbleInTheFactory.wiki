@@ -3,11 +3,11 @@
 	- **The whole graphics, music and sound effects were made by myself**
 - [[Main Menu|main-menu]]
 	- The **Construction** option was replaced with the **Exit** (instead of the builtin level editor, there is a system which read data files in [JSON](https://en.wikipedia.org/wiki/JSON "JSON - Wikipedia") format)
-	- The moving parts of the background for the stage number counter **move horizontally**, not vertically
+	- The moving parts of the background for the stage number counter **move horizontally**, not vertically (it was an intended change)
 - [[Stage Selection|stage-selection]]
 	- **There is no constant number of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
 - [[Stage|stage]]
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
 	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time.
 - [[Score|score]]
-	- **The constant number of enemy types** (4) **was removed**, here is dependant of defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
+	- **The constant number of enemy types** (4) **was removed**, here is dependant on defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
