@@ -1,7 +1,6 @@
 All the remaining tasks to complete are written below (they are split by the [[scenes|scenes]]):
 
 1. **MAIN MENU** (DONE)
-	- [X] Data storage support in build
 2. **STAGE SELECTION**
 	- [ ] 10 stages
 3. **STAGE**
