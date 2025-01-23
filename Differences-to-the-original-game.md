@@ -9,5 +9,6 @@
 - [[Stage|stage]]
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
 	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time.
+	- Any player robot on the 4th rank when receives hit, it does not "degrade" itself to the 3rd rank. It just have reduced health points by one.
 - [[Score|score]]
 	- **The constant number of enemy types** (4) **was removed**, here is dependant on defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
