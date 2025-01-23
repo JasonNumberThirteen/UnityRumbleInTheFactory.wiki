@@ -15,7 +15,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 		- [X] Points count
 	- [X] Refactoring of code
 	- [X] Game objects rework in hierarchy
-	- [ ] Correct flow of counting enemies for 2 players
+	- [X] Correct flow of counting enemies for 2 players
 	- [ ] Adding bonus 1000 points to the player who destroyed as many enemies (2 players mode only)
 5. **GAME OVER** (DONE)
 6. **HIGH SCORE** (DONE)
