@@ -2,7 +2,7 @@ All the remaining tasks to complete are written below (they are split by the [[s
 
 1. **MAIN MENU** (DONE)
 2. **STAGE SELECTION**
-	- [ ] 10 stages
+	- [ ] 20 stages
 3. **STAGE** (DONE)
 4. **SCORE** (DONE)
 5. **GAME OVER** (DONE)
