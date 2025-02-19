@@ -4,7 +4,7 @@ There are six types of bonuses and each gives different effects. They are spawne
 
 The bonuses and their effects are detailed in the following table:
 
-| Sprite | Name | Effect |
+| Sprite | Type | Effect |
 | :---: | :---: | --- |
 | ![Shield](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/assets/40078536/65c5ad13-8b5f-461b-b820-18475d8056b8) | Shield | **Gives a robot temporary invincibility against enemy projectiles**. It works the same way for both the players & enemies. |
 | ![Freeze](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/assets/40078536/5e61d28d-a054-454a-b752-7785bec2c121) | Freeze | Temporarily disables all robots of the other side. If collected by the player, **it disables all enemies, both already on the map and every spawned**. If collected by an enemy, **it disables all the players present on the map**. |
