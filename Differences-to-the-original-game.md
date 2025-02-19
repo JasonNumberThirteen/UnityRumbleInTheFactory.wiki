@@ -12,6 +12,7 @@
 	- **There is no constant number of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
 - [[Stage|stage]]
 	- The HUD panel automatically adjusts positions of counters, so there is no gap when the one player mode is launched (in original, it is present)
+	- When bullets collide with each other, there is a splatter effect (in original, there is no visual effect at all)
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
 	- An enemy with a bonus does not have violet color; instead, its color "fades" back and forth
 	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time
