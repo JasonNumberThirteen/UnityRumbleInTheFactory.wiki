@@ -2,13 +2,24 @@
 - Overall
 	- **The whole graphics, music and sound effects were made by myself**
 - [[Main Menu|main-menu]]
+	- Score values (both players and high score) are serialised between game sessions, so they are not lost after launching the game again
+	- Score counters on top of the screen are always centered independently on number of visible UI elements
 	- The **Construction** option was replaced with the **Exit** (instead of the builtin level editor, there is a system which read data files in [JSON](https://en.wikipedia.org/wiki/JSON "JSON - Wikipedia") format)
+	- There is an additional UI text placed on lower right corner of the screen showing the game version
+	- There is no demo movie launching itself after a couple of seconds without pressing anything
 	- The moving parts of the background for the stage number counter **move horizontally**, not vertically (it was an intended change)
 - [[Stage Selection|stage-selection]]
 	- **There is no constant number of stages** (35) - here it depends on data files found by the component responsible for it; therefore it shows a message if no stages were found in "[Resources](https://docs.unity3d.com/ScriptReference/Resources.html "Unity - Scripting API: Resources")" directory
 - [[Stage|stage]]
+	- The HUD panel automatically adjusts positions of counters, so there is no gap when the one player mode is launched (in original, it is present)
 	- The gained points counter is a UI text instead of sprite (it does not disappear "just like that" but it slowly moves upwards and fades out)
-	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time.
-	- Any player robot on the 4th rank when receives hit, it does not "degrade" itself to the 3rd rank. It just have reduced health points by one.
+	- An enemy with a bonus does not have violet color; instead, its color "fades" back and forth
+	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time
+	- When the player can fire 2 bullets at once, they can fire again anytime (in original, the second bullet is always fired after the first one with a little delay)
+	- **PLAYER FOURTH RANK**
+		- Dealt damage is doubled - in original, it is the same
+		- Grid tiles cannot be destroyed, even on highest rank (in original, grass tiles are destroyable)
+		- When any player robot receives hit, it does not "degrade" itself to the 3rd rank. It just have reduced number of health points
 - [[Score|score]]
-	- **The constant number of enemy types** (4) **was removed**, here is dependant on defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project.
+	- **The constant number of enemy types** (4) **was removed**, here is dependant on defeated types of enemies and can take from 0 to N. This allows to automatically detect what type of enemy was defeated by the player after adding your own type into the project
+	- There is no translation effect with a visible leftover after the beaten stage when counting enemies was finished (it is present in original, though)
