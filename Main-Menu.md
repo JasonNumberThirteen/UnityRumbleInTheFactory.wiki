@@ -1,7 +1,7 @@
 # Main Menu
 > Accessible from: at start, [[Game Over|game-over]], [[High Score|high-score]]
 
-The main menu scene is a scene launched at the start of the application. It consists of the game logo, animated cursor indicating currently selected option and several texts displaying the player 1 score, the player 2 score (**only when the 2 players mode was selected**), current high score, three options to choose from, credits and the game version in the bottom right corner.
+The main menu scene is a scene launched at the start of the application. It consists of the game logo, animated cursor indicating currently selected option and several texts displaying the player 1 score, the player 2 score (**only when the 2 player mode was selected**), current high score, three options to choose from, credits and the game version in the bottom right corner.
 
 ![Main menu](https://github.com/JasonNumberThirteen/UnityRumbleInTheFactory/blob/main/Screenshots/MainMenu.png?raw=true)
 
