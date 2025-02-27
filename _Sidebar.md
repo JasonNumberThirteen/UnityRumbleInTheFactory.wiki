@@ -14,7 +14,7 @@
 4. [[GAMEPLAY|gameplay]]
 	* [[Building Stage Layout|building-stage-layout]]
 	* [[Spawning Enemies|spawning-enemies]]
-	* [[Destructing Tiles|destructing-tiles]]
+	* [[Destroying Tiles|destroying-tiles]]
 	* [[Playing Sound Effects|playing-sound-effects]]
 	* [[Spawning Bonuses|spawning-bonuses]]
 	* [[Player Ranks|player-ranks]]
@@ -40,4 +40,3 @@
 	* [[Player Data|player-data]]
 	* [[Enemy Data|enemy-data]]
 	* [[Serialising Data|serialising-data]]
-8. [[PROJECT STATUS|project-status]]
