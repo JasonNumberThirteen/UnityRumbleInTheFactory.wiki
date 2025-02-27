@@ -36,6 +36,7 @@
 	* [[Gamepad Input Support|gamepad-input-support]]
 	* [[Reading Stage Data Files|reading-stage-data-files]]
 	* [[Two Player Mode Detection|two-player-mode-detection]]
+	* [[Game Data|game-data]]
 	* [[Player Data|player-data]]
 	* [[Enemy Data|enemy-data]]
 	* [[Serialising Data|serialising-data]]
