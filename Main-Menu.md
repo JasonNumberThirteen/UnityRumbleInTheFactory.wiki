@@ -17,6 +17,6 @@ The first two options initialise the [[stage selection scene|Stage-Selection]]. 
 ### 1 PLAYER
 One player mode allows you to start the game only for one player. It hides some objects being active only for the second player.
 ### 2 PLAYERS
-Two players mode allows you to start the game in cooperation with another player. In this mode, you can gain bonus points after beating the stage for defeating highest number of enemies.
+Two player mode allows you to start the game in cooperation with another player. In this mode, you can gain bonus points after beating the stage for defeating highest number of enemies.
 ### EXIT
 Closes the application. This option is not available for WebGL platform.
