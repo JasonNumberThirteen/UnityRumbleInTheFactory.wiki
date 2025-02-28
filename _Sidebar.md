@@ -26,7 +26,6 @@
 	* [[Tiles|tiles]]
 	* [[Bonuses|bonuses]]
 	* [[Spawners|spawners]]
-	* [[Visual Effects|visual-effects]]
 6. [[UI|ui]]
 	* [[Main Menu Counters|main-menu-counters]]
 	* [[Translation Background|translation-background]]
