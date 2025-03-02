@@ -13,5 +13,5 @@ When the [[stage|stage]] begins, all the sounds are muted until **the music stop
 The following table presents specific conditions for some types of sound effects:
 | Sound effect | Conditions | When is temporarily/permanently muted?
 | :---: | --- | --- |
-| Player robot idle | When all the players are standing still, the game is running and at least one enemy has to be destroyed (on the map or waiting to spawn in queue). | When collected a bonus (temporarily) or the game is over (permanently). |
-| Player robot movement | When any of the players is moving and the game is running. | When collected a bonus (temporarily) or the game is over (permanently). |
+| Player robot idle | When all the players are standing still, the game is running and at least one enemy has to be destroyed (on the map or waiting to spawn in queue). | When collected a bonus (temporarily), gained new life (temporarily) or the game is over (permanently). |
+| Player robot movement | When any of the players is moving and the game is running. | When collected a bonus (temporarily), gained new life (temporarily) or the game is over (permanently). |
