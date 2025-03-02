@@ -1,4 +1,4 @@
-After completing successfully the 20th stage, the player advances to the next difficulty level (tier) which is recognisable by number of stars shown under the stage number text (before the next stage starts). Difficulty levels affect enemies statistics and ability to collect bonuses like the players! The following table presents details for every difficulty level:
+After completing successfully the 20th stage, the player advances to the next difficulty level (tier) which is recognisable by number of stars shown under the stage number text (before the next stage starts). Difficulty levels affect enemies' statistics and ability to collect [[bonuses|bonuses]] like the players! The following table presents details for every difficulty level:
 | Number of stars | Enemy spawn delay [s] | Limit of enemies on the map | Enemy movement speed multiplier | Enemy shoot delay multiplier | Are enemies able to collect bonuses? |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | none | 2 | 3 | 100% | 100% | ❌ |
