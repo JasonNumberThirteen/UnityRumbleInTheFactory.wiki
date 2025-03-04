@@ -15,7 +15,7 @@ All the data about the player are labeled in the table. Some values had to be se
 | Score | Current number of gained points. | ✅ |
 | Lives | Current number of lives. If the player was defeated and no lives left, then they are considered as defeated definitively (the "Is Alive" flag is set to false). | ❌ |
 | Rank Number | Current number of rank. This is for setting appropriate rank to the player when the player is spawned (or respawned) or collected a bonus. | ❌ |
-| Ranks | An array of data about every separate rank (it contains statistics values such as movement speed or dealt damage) | ❌ |
+| Ranks | An array of data about every separate rank (it contains statistics values such as movement speed or dealt damage). | ❌ |
 | Initial Lives | Number of initial lives set on the start of the game session. | ❌ |
 | Max Lives | Maximum number of lives (an upper bound). | ❌ |
 | Initial Rank Number | Initial number of rank set on start of the game session. | ❌ |
