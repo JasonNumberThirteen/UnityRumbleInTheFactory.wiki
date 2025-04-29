@@ -3,7 +3,7 @@ This page presents some technical details about playing sound effects on the [[s
 ## General information
 During the [[stage|stage]], playing sound required unconventional approach because some of them have to be temporarily or permamently muted under specific conditions.
 
-First of all, the manager controlling sound effects generates several sound "channels" (empty game objects with the "Audio Source" component attached). The first one is specifically made for **sounds about the player standing still** (idle) **and moving**. Cases of handling two players on the map at once are handled in separate controller. Next sound channels serve as "slots" for playing the rest of sounds such as robot explosion of destroying tiles.
+First of all, the manager controlling sound effects generates several sound "channels" (empty game objects with the "Audio Source" component attached). The first one is specifically made for **sounds about the player standing still** (idle) **and moving**. Cases of handling two players on the map at once are handled in separate controller. Next sound channels serve as "slots" for playing the rest of sounds such as robot explosion or destroying tiles.
 
 If specific sound is given to the manager to play, the manager selects the first free sound channel which is not playing any sound at the moment. Then, the same sound is played from this channel. If there is no any free channel to select, then playing sound is cancelled.
 
