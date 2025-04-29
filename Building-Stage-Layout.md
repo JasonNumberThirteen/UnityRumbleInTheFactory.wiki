@@ -3,7 +3,7 @@ This page contains information about placing [[tiles|tiles]] on the map by retri
 ## General information
 <img align="right" src="https://github.com/user-attachments/assets/1fc6956b-3898-48f2-bceb-9adf0d540f95"/>
 
-Stage layouts consist of 26x26 [[tiles|tiles]]. The manager responsible for creating tiles takes integer values from the data and place correct prefab if this value fits between range of tile prefabs. Stage is built in columns and the procedure always start from the top-left corner.
+Stage layouts consist of 26x26 [[tiles|tiles]]. The manager responsible for creating tiles takes integer values from the data and places correct prefab if this value fits between range of tile prefabs. Stage is built in columns and the procedure always start from the top-left corner.
 
 ### Tile prefabs
 The following table presents tile prefabs assigned to corresponding value adjusted to indexed notation (starting from zero):
