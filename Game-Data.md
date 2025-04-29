@@ -14,4 +14,4 @@ The following table shows what data are stored (some values are serialised to st
 | Game Is Over | A boolean value checking if the game (as a current session) is over. | ❌ |
 | Beaten High Score | A boolean value checking if the current high score was beaten. This is for awarding the player with an additional life for beating current high score. | ❌ |
 | Previous High Score | Highest number of points taken as a snapshot while starting another game session. This is to display the previous value in the score scene. | ❌ |
-| Stages Data | An array of serialisable class implemented for storing data of stages. | ❌ |
+| Stages Data | An array of instances of the serialisable class implemented for storing data of stages. | ❌ |
