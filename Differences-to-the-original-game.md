@@ -17,6 +17,7 @@
 	- An enemy with a bonus does not have violet color; instead, its color "fades" back and forth
 	- Already spawned bonus does not vanish when another one is spawned. There may be a lot of them in the same time
 	- When the player can fire 2 bullets at once, they can fire again anytime (in original, the second bullet is always fired after the first one with a little delay)
+	- A robot of the other side can be telefragged if it comes too close to the spawned robot which was just spawned by the spawner (in original, only a collision is triggered during spawning preventing you from moving on a spawner)
 	- **PLAYER FOURTH RANK**
 		- Dealt damage is doubled - in original, it is the same
 		- Grid tiles cannot be destroyed, even on highest rank (in original, grass tiles are destroyable)
