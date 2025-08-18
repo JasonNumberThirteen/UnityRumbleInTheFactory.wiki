@@ -5,7 +5,7 @@ To provide correct flow of the game between stages, a separate scriptable object
 
 ### Data
 All the data about the player are labeled in the table. Some values had to be serialised to store them after exiting the application, see the "[[Serialising Data|serialising-data]]" page for more information.
-| Data type | Description | Saveable? |
+| Data type | Description | Is it saveable? |
 | :---: | --- | :---: |
 | Defeated Enemies | A dictionary containing information about number of defeated enemies per type (an enemy type is added only if defeated at least one enemy of this type). It is reset when the next stage is started. | ❌ |
 | Spawner | A reference to the spawner game object existing on the stage scene. This is to initiate respawning when the player is destroyed (if has any lives left) and checking if the player should be considered as active (due to the 2 player mode and the second player). | ❌ |
