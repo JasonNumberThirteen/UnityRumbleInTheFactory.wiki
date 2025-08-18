@@ -1,5 +1,5 @@
 Gaining the [[rank bonus|bonuses]] promotes the player robot which affects several statistics considered as overall "power". It also changes visual look of the robot controllable by the player. Differences between ranks are shown in the following table:
-| Rank | Appearance (Player 1) | Appearance (Player 2) | Health points | Robot movement speed | Dealt damage | Bullet movement speed | Is able to destroy metal tiles? | Limit of bullets on the map |
+| Rank | Appearance (Player 1) | Appearance (Player 2) | Health points | Robot movement speed | Dealt damage | Bullet movement speed | Is it able to destroy metal tiles? | Limit of bullets on the map |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | ![Player1RobotRank1](https://github.com/user-attachments/assets/349a9331-2859-4635-b237-424fde7146f1) | ![Player2RobotRank1](https://github.com/user-attachments/assets/81c3c28b-01a8-4657-9652-ded9aaf9498d) | 1 | 3 | 1 | 6.5 | ❌ | 1 |
 | 2 | ![Player1RobotRank2](https://github.com/user-attachments/assets/0268566f-a72d-4589-ac87-83fd4ea8eadf) | ![Player2RobotRank2](https://github.com/user-attachments/assets/de840361-5fa3-4ec6-acb5-0667e863050b) | 1 | 3.25 | 1 | 7.5 | ❌ | 1 |
