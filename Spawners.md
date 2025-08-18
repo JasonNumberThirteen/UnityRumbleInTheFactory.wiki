@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/user-attachments/assets/28541040-8223-4aba-9fd5-34567d8614de"/>
+<img align="right" src="https://github.com/user-attachments/assets/1ea3d3f5-79f7-444d-ba2e-a6f7a026ab44"/>
 
 Spawners are responsible for creating [[robot|robots]] entities and placing them on the stage board during the [[gameplay|stage]]. When they start blinking, they spawn a robot after a short time.
 
