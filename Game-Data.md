@@ -7,7 +7,7 @@ In order to make some important data transferrable between scenes, the game need
 The following table shows what data are stored (some values are serialised to store them after exiting the application, see the "[[Serialising Data|serialising-data]]" page for more information):
 | Data type | Description | Is it saveable? |
 | :---: | --- | :---: |
-| High score | Current highest number of points gained in previous session. By default, it is equal to 20,000. | ✅ |
+| High score | Current highest number of points gained in previous session. By default, it is equal to 20.000. | ✅ |
 | Stage number | Current stage number in the game session. | ✅ |
 | Entered Stage Selection | A boolean value checking if the player was transferred to the stage selection. This is to avoid moving the main menu UI panel once again when the player returns to the main menu scene from the stage selection scene. | ❌ |
 | Selected Two Player Mode | A boolean value checking if the player selected the two player mode. | ❌ |
