@@ -1,12 +1,12 @@
 This page contains information about placing [[tiles|tiles]] on the map by retrieved data from the current [[stage|stage]].
 
 ## General information
-<img align="right" src="https://github.com/user-attachments/assets/1fc6956b-3898-48f2-bceb-9adf0d540f95"/>
+<img align="right" src="https://github.com/user-attachments/assets/373bc5bb-f610-488c-b560-a0f276a50db8" />
 
-Stage layouts consist of 26x26 [[tiles|tiles]]. The manager responsible for creating tiles takes integer values from the data and places correct prefab if this value fits between range of tile prefabs. Stage is built in columns and the procedure always start from the top-left corner.
+Stage layouts consist of **26x26** [[tiles|tiles]]. The manager responsible for creating tiles takes integer values from the data and places correct prefab if this value fits between range of tile prefabs. Stage is built in columns and the procedure always start from the top-left corner.
 
 ### Tile prefabs
-The following table presents tile prefabs assigned to corresponding value adjusted to indexed notation (starting from zero):
+The following table presents **tile prefabs assigned to corresponding value adjusted to indexed notation** (starting from zero):
 Index | Tile type |
 | :---: | :---: |
 | 0 | Bricks |
@@ -15,7 +15,7 @@ Index | Tile type |
 | 3 | Slippery Floor |
 | 4 | Toxic Waste |
 
-All values exceeding the range of this table, are ignored.
+All values exceeding the range of this table, **are ignored**.
 
 ### Taken areas
 During building a stage layout, all areas considered as taken (prohibited), **are ignored**. These areas include:
