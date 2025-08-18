@@ -5,7 +5,7 @@ In order to make some important data transferrable between scenes, the game need
 
 ### Data
 The following table shows what data are stored (some values are serialised to store them after exiting the application, see the "[[Serialising Data|serialising-data]]" page for more information):
-| Data type | Description | Saveable? |
+| Data type | Description | Is it saveable? |
 | :---: | --- | :---: |
 | High score | Current highest number of points gained in previous session. By default, it is equal to 20,000. | ✅ |
 | Stage number | Current stage number in the game session. | ✅ |
