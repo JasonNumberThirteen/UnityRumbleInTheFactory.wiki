@@ -9,9 +9,21 @@ If specific sound is given to the manager to play, the manager selects the first
 
 When the [[stage|stage]] begins, all the sounds are muted until **the music stops playing**.
 
-## Specific conditions of playing some sound effects
-The following table presents specific conditions for some types of sound effects:
-| Sound effect | Conditions | When is temporarily/permanently muted?
-| :---: | --- | --- |
-| Player robot idle | When all the players are standing still, the game is running and at least one enemy has to be destroyed (on the map or waiting to spawn in queue). | When collected a bonus (temporarily), gained new life (temporarily) or the game is over (permanently). |
-| Player robot movement | When any of the players is moving and the game is running. | When collected a bonus (temporarily), gained new life (temporarily) or the game is over (permanently). |
+## Specific conditions of playing the player robot movement sound effects
+The following table presents specific conditions for the sound effects about the player robots movement:
+<table border="1" cellspacing="0" cellpadding="5">
+  <tr>
+    <th>Sound effect</th>
+    <th>Conditions</th>
+    <th>When is temporarily/permanently muted?</th>
+  </tr>
+  <tr>
+    <td style="text-align:center;">Player robot idle</td>
+    <td>When all the players are standing still, the game is running and at least one enemy has to be destroyed (on the map or waiting to spawn in queue).</td>
+    <td rowspan="2" style="text-align:center;">When collected a bonus (temporarily), gained new life (temporarily) or the game is over (permanently).</td>
+  </tr>
+  <tr>
+    <td style="text-align:center;">Player robot movement</td>
+    <td>When any of the players is moving and the game is running.</td>
+  </tr>
+</table>
