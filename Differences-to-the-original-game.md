@@ -1,6 +1,7 @@
 "**Rumble In The Factory**" is a game project inspired by "**Battle City**" made in 1985 by [Namco](https://en.wikipedia.org/wiki/Namco "Namco - Wikipedia"). Although I did my best to keep the biggest part of the original game unchanged, there **ARE** some significant differences (some of them improve flexibility) which may not be noticeable at first sight. All differences are written below:
 - Overall
 	- **The whole graphics, music and sound effects were made by myself**
+	- The original game does not have any difficulty levels increasing progressively after beating the last stage
 - [[Main Menu|main-menu]]
 	- Score values (both players and high score) are serialised between game sessions, so they are not lost after launching the game again
 	- Score counters on top of the screen are always centered independently on number of visible UI elements
