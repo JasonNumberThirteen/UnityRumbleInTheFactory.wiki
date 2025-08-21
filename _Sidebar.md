@@ -38,4 +38,5 @@
 	* [[Game Data|game-data]]
 	* [[Player Data|player-data]]
 	* [[Enemy Data|enemy-data]]
+	* [[Rank Data|rank-data]]
 	* [[Serialising Data|serialising-data]]
