@@ -39,4 +39,5 @@
 	* [[Player Data|player-data]]
 	* [[Enemy Data|enemy-data]]
 	* [[Rank Data|rank-data]]
+	* [[Bullet Stats Data|bullet-stats-data]]
 	* [[Serialising Data|serialising-data]]
