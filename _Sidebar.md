@@ -30,6 +30,7 @@
 	* [[Main Menu Counters|main-menu-counters]]
 	* [[Translation Background|translation-background]]
 	* [[HUD Panel|hud-panel]]
+	* [[Gained Points Counter|gained-points-counter]]
 	* [[Score Counters|score-counters]]
 7. [[MISCELLANEOUS|miscellaneous]]
 	* [[Gamepad Input Support|gamepad-input-support]]
