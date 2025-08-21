@@ -6,4 +6,5 @@ The "**Miscalleneous**" page is a separate section for the others unclassified t
 * The "[[Player Data|player-data]]" page is dedicated to data about the player for correct behavior between stages,
 * The "[[Enemy Data|enemy-data]]" page is about data of every enemy type,
 * The "[[Rank Data|rank-data]]" page has information about the data of every robot per single rank,
+* The "[[Bullet Stats Data|bullet-stats-data]]" page shows all the details about the data of a single bullet,
 * The "[[Serialising Data|enemy-data]]" page presents topic of serialisation process for storing saved data after exiting the application.
