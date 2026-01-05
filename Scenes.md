@@ -1,9 +1,10 @@
 "**Rumble In The Factory**" contains the following scenes:
-1. [[Main Menu|main-menu]],
-2. [[Stage Selection|stage-selection]],
-3. [[Stage|stage]],
-4. [[Score|score]],
-5. [[Game Over|game-over]],
-6. [[High Score|high-score]].
+1. [[Boot|boot]],
+2. [[Main Menu|main-menu]],
+3. [[Stage Selection|stage-selection]],
+4. [[Stage|stage]],
+5. [[Score|score]],
+6. [[Game Over|game-over]],
+7. [[High Score|high-score]].
 
 The order of the scenes corresponds to the order of displaying scenes in the game.
