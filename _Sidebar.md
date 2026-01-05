@@ -5,6 +5,7 @@
 	* [[Game rules|game-rules]]
 	* [[Differences to the original game|differences-to-the-original-game]]
 3. [[SCENES|scenes]]
+	* [[Boot|boot]]
 	* [[Main Menu|main-menu]]
 	* [[Stage Selection|stage-selection]]
 	* [[Stage|stage]]
